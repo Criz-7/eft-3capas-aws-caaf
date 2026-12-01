@@ -1,0 +1,12 @@
+<?php
+// Copia este archivo como config.php (NO subas config.php al repositorio).
+// En AWS lo genera automáticamente scripts/user-data.sh al lanzar cada instancia.
+return [
+    'db_host'    => 'db-app-caaf.xxxxxxxx.us-east-1.rds.amazonaws.com',
+    'db_user'    => 'admin',
+    'db_pass'    => 'CAMBIAR_PASSWORD',
+    'db_name'    => 'appdb',
+    'iniciales'  => 'CAAF',
+    // URL del bucket S3 con los recursos estáticos (vacío = usar carpeta local assets/)
+    'assets_url' => '',
+];
